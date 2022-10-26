@@ -1,4 +1,4 @@
-# **SOLIDITY TUTORIAL 01**
+# **TUTORIAL 01**
 # 1. [Primer Programa](#Topic-title-0)
 
 ## _by Darwin Gomez_
@@ -8,7 +8,7 @@
 
 
 
-# EVENTOS EN SOLIDITY
+# EVENTOS
 Eventos. Los eventos son un tipo de dato que sirve para emitir avisos de que ocurrió alguna acción en particular.
 Puede ser utilizado por clientes para escuchar cambios importantes, y también pueden utilizarse para indexar información.
 Protocolos como [TheGraph](https://thegraph.com/en/) utilizan indexación de eventos para agregación de información
@@ -44,7 +44,7 @@ contract Eventos {
 }
 ```
 
-# FUNCIONES EN SOLIDITY
+# FUNCIONES
 
 FUNCIONES Funciones
 Son piezas de código definidas por un nombre, parámetros y modificadores.
