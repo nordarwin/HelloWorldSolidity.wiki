@@ -109,23 +109,51 @@ contract Modificadores {
 }
 ```
 
+# Manejo de errores
+assert:
+Permite evaluar un valor. Se utiliza para pruebas, compara dos valores
+revert:
+Interrumpe la ejecucion de una funcion. Y revierte todos los cambios realizados hasta el momento. Es un error que regresa todas las modificaciones de estado realizadas durante la ejecución de la función. Recibe por parámetro un mensaje de error
+require:
+Evalua una condicion y en caso de no cumplirla, ejecuta un revert. Es una variación del revert que recibe por parámetro una expresión booleana y revierte si esta expresión es falsa.
+Cabe destacar que cualquier consumo de gas ejecutado hasta el momento de un revert se debe pagar, porque el cómputo fué utilizado
+
+
+```
+// SPDX-License-Identifier: GPL-3.0
+
+pragma solidity >=0.7.0 <0.9.0;
+
+contract Errores {
+    
+    address private owner;
+    
+    constructor() {
+        owner = msg.sender;
+    }
+    
+    function Suma(uint numero1, uint numero2) public view EsOwner() returns (uint) {
+        return numero1 + numero2;
+    }
+    
+    modifier EsOwner() {
+        require(msg.sender == owner, "El usuario no es el creador del contrato");
+        _;
+    }
+    
+}
+```
+
+
+# XXXXXX
+
+
+
+```
+
+```
+
 # XXXXX
-
-
-```
-
-```
-
-
-XXXXXX
-
-
-
-```
-
-```
-
-XXXXX
 
 ```
 
