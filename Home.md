@@ -317,10 +317,45 @@ contract Importacion {
 ```
 
 
-# XXXXX
+# HERENCIA
+La herencia es la oportunidad que tenemos de reutilizar codigo que esta en un contrato y pasarlo a otro codigo ya validado. A la herencia la identificamos con sentencia is
+Si un contrato tiene un constructor con parametros, debemos indicar que valores debe tomar ese constructor para poder derivarse.
+Solidity esta orientado a contratos. La unidad central es el contrato.
+
+### OVERRIDE
+Podemos definir funciones de tipo virtual, para indicar que pueden ser redefinidas en sus contratos derivados.
+Cuando se redefine una funcion se debe indicar el tipo "override" en su declaracion.
+Solidity is an object-oriented, high-level language for implementing smart contracts. Smart contracts are programs which govern the behaviour of accounts within the Ethereum state.
+Si una funcion virtual no define implementacion, el contrato se convierte en un contrato abstracto.
+
+### INTERFACES
+Nos permite definir el comportamiento que queremos que tenga un contrato.
+Se implementa igual que la herencia de contratos.
+Sus funciones no tienen implementacion, solo encabezados.
+
+### SUPER
+Podemos hacer referencia a algun elemento o funcion de la clase superior por medio de la sentencia "super"
+Con "super" vamos a poder llamar a funciones de la forma en que esten escritas en el contrato anterior, simplemente con la sentencia super.
 
 ```
+// SPDX-License-Identifier: GPL-3.0
 
+pragma solidity >=0.7.0 <0.9.0;
+
+import "./Interface.sol";
+import "./Modificadores.sol";
+
+contract Herencia is Suma, Modificadores {
+    
+    constructor(string memory nombreNuevo) Modificadores(nombreNuevo) {
+        
+    }
+    
+    function sumar(uint numero1, uint numero2) public override EsOwner() view returns(uint) {
+        return numero1 + numero2;
+    }
+    
+}
 ```
 
 
