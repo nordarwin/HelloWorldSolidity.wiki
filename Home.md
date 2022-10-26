@@ -1,7 +1,7 @@
 # 1. [Primer Programa](#Topic-title-0)
 
 
-# **# Svelte Tutorial 01**
+# **# Solidity Tutorial 01**
 ## _## by Darwin Gomez_
 
 
