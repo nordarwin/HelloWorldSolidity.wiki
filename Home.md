@@ -77,8 +77,8 @@ contract Funciones {
 }
 ```
 
-MODIFICADORES
-Modificadores
+# MODIFICADORES
+
 Los modificadores son funciones especiales por el usuario y que se añaden a otra función para envolver su funcionamiento.
 Ejecutan codigo al inicio de la funcion, su uso esta ligado a la restriccion de permisos, para la llamada de las mismas.
 
@@ -109,7 +109,7 @@ contract Modificadores {
 }
 ```
 
-XXXXX
+# XXXXX
 
 
 ```
