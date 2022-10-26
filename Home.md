@@ -109,15 +109,17 @@ contract Modificadores {
 }
 ```
 
-# Manejo de errores
+# MANEJO DE ERRORES
+***
 assert:
 Permite evaluar un valor. Se utiliza para pruebas, compara dos valores
+***
 revert:
 Interrumpe la ejecucion de una funcion. Y revierte todos los cambios realizados hasta el momento. Es un error que regresa todas las modificaciones de estado realizadas durante la ejecución de la función. Recibe por parámetro un mensaje de error
+***
 require:
 Evalua una condicion y en caso de no cumplirla, ejecuta un revert. Es una variación del revert que recibe por parámetro una expresión booleana y revierte si esta expresión es falsa.
 Cabe destacar que cualquier consumo de gas ejecutado hasta el momento de un revert se debe pagar, porque el cómputo fué utilizado
-
 
 ```
 // SPDX-License-Identifier: GPL-3.0
