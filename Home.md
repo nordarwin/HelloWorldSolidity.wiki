@@ -298,9 +298,22 @@ contract Recepcion {
 Con la sentencia import podemos hacer referencia a un contrato que este definido en el mismo ambito en el que estamos trabajando. Tambien podemos importar contratos, que se encuentren en un repositorio o en npm.
 Ademas de contratos podemos importar librerias que son similares a los contratos, pero no tienen estado y solo brindan utilidad.
 ### Open Zeppelin Contracts
+### https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/utils/math/SafeMath.sol
 
 ```
+// SPDX-License-Identifier: GPL-3.0
 
+pragma solidity >=0.7.0 <0.9.0;
+
+import "@openzeppelin/contracts/utils/math/SafeMath.sol";
+
+contract Importacion {
+    
+    function sumarNumeros(uint numero1, uint numero2) public pure returns (uint) {
+        return SafeMath.add(numero1,numero2);
+    }
+    
+}
 ```
 
 
