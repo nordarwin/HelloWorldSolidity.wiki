@@ -44,6 +44,20 @@ contract Eventos {
 }
 ```
 
+# FUNCIONES EN SOLIDITY
+
+FUNCIONES Funciones
+Son piezas de código definidas por un nombre, parámetros y modificadores.
+
+
+```
+
+```
+
+
+
+
+
 2. [Segundo Programa](#Topic-subtitle-1)
 
 
