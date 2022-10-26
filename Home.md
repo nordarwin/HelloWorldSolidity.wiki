@@ -79,10 +79,34 @@ contract Funciones {
 
 MODIFICADORES
 Modificadores
-Los modificadores son funciones especiales por el usuario y que se añaden a otra función para envolver su funcionamiento
+Los modificadores son funciones especiales por el usuario y que se añaden a otra función para envolver su funcionamiento.
+Ejecutan codigo al inicio de la funcion, su uso esta ligado a la restriccion de permisos, para la llamada de las mismas.
 
 ```
+// SPDX-License-Identifier: GPL-3.0
 
+pragma solidity >=0.7.0 <0.9.0;
+
+contract Modificadores {
+    
+    address private owner;
+    string private nombreOwner;
+    
+    constructor(string memory nombre) {
+        owner = msg.sender;
+        nombreOwner = nombre;
+    }
+    
+    function Suma(uint numero1, uint numero2) public view EsOwner() returns (uint) {
+        return numero1 + numero2;
+    }
+    
+    modifier EsOwner() {
+        if (msg.sender != owner) revert();
+        _;
+    }
+    
+}
 ```
 
 XXXXX
