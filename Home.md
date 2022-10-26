@@ -294,7 +294,10 @@ contract Recepcion {
 }
 ```
 
-# XXXXX
+# IMPORTAR UNA DEPENDENCIA
+Con la sentencia import podemos hacer referencia a un contrato que este definido en el mismo ambito en el que estamos trabajando. Tambien podemos importar contratos, que se encuentren en un repositorio o en npm.
+Ademas de contratos podemos importar librerias que son similares a los contratos, pero no tienen estado y solo brindan utilidad.
+### Open Zeppelin Contracts
 
 ```
 
