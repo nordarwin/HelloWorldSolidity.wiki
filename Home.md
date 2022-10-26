@@ -1,8 +1,8 @@
-1. [Primer Programa](#Topic-title-0)
+# 1. [Primer Programa](#Topic-title-0)
 
 
-**# Svelte Tutorial 01**
-_## by Darwin Gomez_
+# **# Svelte Tutorial 01**
+## _## by Darwin Gomez_
 
 
 
