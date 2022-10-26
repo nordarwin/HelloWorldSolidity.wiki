@@ -200,7 +200,19 @@ Priority fee
 A partir del [EIP1559 ](https://eips.ethereum.org/EIPS/eip-1559), se realizaron cambios importantes al mercado de gas, y se contempla el priority fee, que es el extra que menciona Sebastián, y es una propina para el minero con la cuál se obtiene prioridad en la ejecución
 
 ```
+// SPDX-License-Identifier: GPL-3.0
 
+pragma solidity >=0.7.0 <0.9.0;
+
+contract Gas {
+    
+    uint public numero;
+    
+    function asignarNumero(uint entrada) public {
+        numero = entrada;
+    }
+
+}
 ```
 
 # XXXXX
