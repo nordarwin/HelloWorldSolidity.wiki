@@ -192,9 +192,8 @@ Gas cost * Gas Price
 ***
 Gas TOTAL
 Es la cantidad total que se debe pagar por la operacion que realizamos.
-´´´
-Gas Total = ( Gas * Gas Price) + Gas Fee
-´´´
+
+`Gas Total = ( Gas * Gas Price) + Gas Fee`
 
 ***
 Priority fee
