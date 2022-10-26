@@ -177,7 +177,28 @@ contract Almacenamiento {
 }
 ```
 
-# XXXXX
+# GAS Y COMISIONES
+Gas y comisiones
+El gas nos indica cuanto procesamiento es necesario para ejecutar una accion. Es el poder de computo, la unidad es fija.
+El gas es una unidad de medida para el procesamiento de la EVM. Se mide en unidades de gas, y es constante para las mismas operaciones.
+***
+gasPrice: Es la cantidad de ETH que pagamos por unidad de gas. Es decir, aunque el gas sea constante, la demanda por ese gas puede subir el precio.
+***
+gasCost: Es la cantidad de unidades de gas que generó la ejecución
+***
+gasFee:
+Es la comision que se le paga al minero por validar nuestra transaccion. Cuando implementamos un contrato o escribimos un valor tambien estamos realizando una transaccion. 
+Gas cost * Gas Price
+***
+Gas TOTAL
+Es la cantidad total que se debe pagar por la operacion que realizamos.
+´´´
+Gas Total = ( Gas * Gas Price) + Gas Fee
+´´´
+
+***
+Priority fee
+A partir del [EIP1559 ](https://eips.ethereum.org/EIPS/eip-1559), se realizaron cambios importantes al mercado de gas, y se contempla el priority fee, que es el extra que menciona Sebastián, y es una propina para el minero con la cuál se obtiene prioridad en la ejecución
 
 ```
 
