@@ -1,22 +1,48 @@
-
-# Svelte Examples
 1. [Primer Programa](#Topic-title-0)
 
 
 **# Svelte Tutorial 01**
 _## by Darwin Gomez_
 
+
+
+
+
+
+# EVENTOS EN SOLIDITY
+Eventos. Los eventos son un tipo de dato que sirve para emitir avisos de que ocurrió alguna acción en particular.
+Puede ser utilizado por clientes para escuchar cambios importantes, y también pueden utilizarse para indexar información.
+Protocolos como [TheGraph](https://thegraph.com/en/) utilizan indexación de eventos para agregación de información
+Atencion que los eventos consumen gas por esto debemos tener mucho cuidado
+
 ```
-<script>
-  let name = "Darwin";
-</script>
+// SPDX-License-Identifier: GPL-3.0
 
-  <h5>Vite + Svelte</h5>
-  <h5>Hello: {name}</h5>
+pragma solidity >=0.7.0 <0.9.0;
 
-<style>
-</style>
-
+contract Eventos {
+    
+    uint[] public numeros;
+    string public resultado;
+    
+    event NotificacionDeCondicion(bool condicion);
+    
+    constructor(bool condicion) {
+        if (condicion) {
+            resultado = "Condicion True";
+        }
+        else {
+            resultado = "Condicion False";
+        }
+        
+        emit NotificacionDeCondicion(condicion);
+        
+        for (uint iterador = 0; iterador < 10; iterador++) {
+            numeros.push(iterador);
+        }
+    }
+    
+}
 ```
 
 2. [Segundo Programa](#Topic-subtitle-1)
