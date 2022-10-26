@@ -48,6 +48,9 @@ contract Eventos {
 
 FUNCIONES Funciones
 Son piezas de código definidas por un nombre, parámetros y modificadores.
+Y que pueden ser invocadas desde otras partes de un contrato.
+o fuera del mismo para realizar una accion.
+El ingreso de parametros es opcional asi como el retorno del valor, puede que una funcion no retorne valores y solo ejecute una accion.
 
 
 ```
