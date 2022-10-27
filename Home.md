@@ -1,8 +1,45 @@
 # **TUTORIAL 01**
+# Curso de Introducción a Solidity
 # 1. [Primer Programa](#Topic-title-0)
-
 ## _by Darwin Gomez_
+Conviértete en blockchain developer una línea de código a la vez y despliega contratos inteligentes a través de Solidity, el lenguaje de programación mas importante en web3.
 
+Aprende la sintaxis y estructura del lenguaje
+Realiza y recibe transferencias de $ETHER desde un contrato
+Maneja los costos de gas en tus despliegues de código
+
+# LA IMPORTANCIA DE LA WEB3 Y DE SOLIDITY
+Más importante incluso que Solidity es la EVM (Ethereum Virtual Machine), por su impacto cultural y tecnológico al implementarse en distintos blockchains.
+Solidity es un lenguaje que compila hacia la EVM, por lo que es compatible con redes como BSC, Polygon, RSK, TRON, etc.
+https://ethereum.org/en/developers/docs/evm/
+
+# WEB3
+Aplicaciones que funcionan sobre internet, integrando tecnologias como big data e inteligencia artificial para lograr escenarios como las redes sociales.
+
+# BLOCKCHAIN
+La aparicion de esta tecnologia juega un rol clave en la evolucion de la web3 ya que agrega una caracteristica innovadora: la descentralizacion.
+
+# SOLIDITY
+No existe una sola plataforma blockchain, pero en la diversidad se destacan aquellas, que agregan la capacidad de ejecutar codigo. Solidity es un lenguaje especialmente creado para el diseño de este codigo conocido como contratos inteligentes.
+
+#INTRODUCCION A LA PROGRAMACION CON SOLIDITY
+# ESTRUCTURA DE UN CONTRATO
+
+
+
+
+# XXXXX
+
+```
+
+```
+
+
+# XXXXX
+
+```
+
+```
 
 
 
@@ -357,6 +394,45 @@ contract Herencia is Suma, Modificadores {
     
 }
 ```
+### INTERFASES
+
+```
+// SPDX-License-Identifier: GPL-3.0
+
+pragma solidity >=0.7.0 <0.9.0;
+
+interface Suma {
+    
+    function sumar(uint numero1, uint numero2) external returns (uint);
+    
+}
+```
+
+
+# POLIMORFISMO
+###INSTANCIAR UN CONTRATO EN OTRO CONTRATO
+Dentro de un contrato podemos hacer referencia a otro contrato ya implementado en la red a traves de su direccion. Para esto podemos utilizar el tipo de contrato al que referenciamos o bien alguna de sus clases superiores.
+
+### POLIMORFISMO
+Capacidad de poder utilizar contratos derivados en estructuras superiores.
+
+```
+// SPDX-License-Identifier: GPL-3.0
+
+pragma solidity >=0.7.0 <0.9.0;
+
+import "./Interface.sol";
+
+contract Polimorfismo {
+    
+    function sumarDesdeContrato(uint numero1, uint numero2, address direccionContrato)
+        public returns(uint) {  
+            Suma interfaceSuma = Suma(direccionContrato);
+            return interfaceSuma.sumar(numero1,numero2);
+    } 
+    
+}
+```
 
 
 # XXXXX
@@ -364,14 +440,6 @@ contract Herencia is Suma, Modificadores {
 ```
 
 ```
-
-
-# XXXXX
-
-```
-
-```
-
 
 
 
